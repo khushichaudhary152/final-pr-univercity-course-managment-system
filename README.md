@@ -72,21 +72,23 @@ flowchart TD
 ## 📸 Database Table Screenshots
 
 ### 1. Students Table
-<img width="1672" height="400" alt="student table" src="https://github.com/user-attachments/assets/a17041e5-6021-4528-8802-9788f3d2005f" />
 
+<img width="1682" height="427" alt="student table" src="https://github.com/user-attachments/assets/d682badb-b1a1-47df-9d0d-5990ce14c2fe" />
 
 ### 2. Courses Table
-<img width="1507" height="215" alt="courses" src="https://github.com/user-attachments/assets/7fbee408-2148-4e89-ae5f-f04bf5fe0354" />
+
+<img width="1470" height="292" alt="course table" src="https://github.com/user-attachments/assets/efd24ccb-d3d1-4d38-844d-cb2f3a87aa56" />
 
 ### 3. Instructors Table
-<img width="1437" height="232" alt="instroctors" src="https://github.com/user-attachments/assets/8add0311-3a45-4665-bd01-bea97b55840a" />
+
+<img width="1646" height="257" alt="instructor table" src="https://github.com/user-attachments/assets/1fcf6574-3921-4a3f-bbcb-51157afcc5a2" />
 
 ### 4. Enrollments Table
-<img width="1661" height="217" alt="enrollment" src="https://github.com/user-attachments/assets/c48fd182-3312-434a-88e2-29932d67b60c" />
+<img width="1150" height="397" alt="enrollment table" src="https://github.com/user-attachments/assets/93738bfa-4f21-4cac-ba14-2b9670979f21" />
 
 ### 5. Departments Table
-<img width="1677" height="222" alt="department" src="https://github.com/user-attachments/assets/b2be626f-6ba6-4ddf-ae9f-3be44f2ae4aa" />
 
+<img width="1662" height="162" alt="department table" src="https://github.com/user-attachments/assets/276bbdee-c8fc-461d-a180-70e6300721ec" />
 
 ## 💻 SQL Query Output Screenshots
 
