@@ -88,3 +88,41 @@ flowchart TD
 <img width="1665" height="175" alt="department tables" src="https://github.com/user-attachments/assets/cdd0c8bc-0505-4a5c-a005-202670cda661" />
 
 
+## 💻 SQL Query Output Screenshots
+
+### 1. INSERT Operation
+
+<img width="1207" height="341" alt="insert new student meera" src="https://github.com/user-attachments/assets/47ef8e96-8738-4d76-807a-3e7d4eb892cc" />
+
+### 2. SELECT Operation
+
+<img width="1142" height="362" alt="select oparation" src="https://github.com/user-attachments/assets/24a04aaa-3800-4131-8fe5-0860e56dff22" />
+
+
+### 3. UPDATE Operation
+
+<img width="1686" height="175" alt="upadate operation" src="https://github.com/user-attachments/assets/37ab8a9f-016e-4526-95d0-811bff8626cd" />
+
+
+### 4. DELETE Operation
+
+<img width="1311" height="412" alt="delete operation" src="https://github.com/user-attachments/assets/4298baa3-9ca0-4668-8b1e-6890dae92db5" />
+
+
+### 5. Aggregate Functions
+
+<img width="1575" height="167" alt="aggregate function" src="https://github.com/user-attachments/assets/a563983e-5cfb-43d7-805a-3fecce1c1205" />
+
+### 6. INNER JOIN
+
+<img width="1680" height="177" alt="inner join" src="https://github.com/user-attachments/assets/e137802d-fac5-4bfd-8afa-892572181528" />
+
+### 7. LEFT JOIN
+
+<img width="1007" height="352" alt="left join" src="https://github.com/user-attachments/assets/8493d680-89a1-4af6-b0ee-7e9101d6dea2" />
+
+### 8. CASE Statement
+
+<img width="1671" height="352" alt="case statement" src="https://github.com/user-attachments/assets/dfdd65e3-cfba-4132-9a78-e255a7fe4fd0" />
+
+
