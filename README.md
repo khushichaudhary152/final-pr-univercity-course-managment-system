@@ -37,16 +37,69 @@ It demonstrates practical SQL operations, database relationships, and advanced q
 
 ```mermaid
 flowchart TD
-    A([Start]) --> B[Create Database]
-    B --> C[Create Tables]
-    C --> D[Insert Sample Data]
-    D --> E[Perform CRUD Operations]
-    E --> F[Execute SQL Queries]
-    F --> G[Apply Joins and Subqueries]
-    G --> H[Use Aggregate Functions]
-    H --> I[Apply Window Functions and CASE]
-    I --> J[Display Results]
-    J --> K([End])
+    A(["🎓 University Course Management System"])
+    B["Create Database: UniversityDB"]
+    C["Create Tables"]
+    
+    D["Departments"]
+    E["Instructors"]
+    F["Students"]
+    G["Courses"]
+    H["Enrollments"]
+
+    I["Insert Sample Records"]
+    J["Perform CRUD Operations"]
+    K["Execute SQL Queries"]
+
+    L["Filtering & Sorting"]
+    M["Aggregate Functions"]
+    N["Joins: INNER, LEFT, RIGHT"]
+    O["Subqueries"]
+    P["String & Date Functions"]
+    Q["Window Functions"]
+    R["CASE Statement"]
+
+    S["Generate Query Results"]
+    T(["Project Completed"])
+
+    A --> B --> C
+    C --> D
+    C --> E
+    C --> F
+    C --> G
+    C --> H
+
+    D --> I
+    E --> I
+    F --> I
+    G --> I
+    H --> I
+
+    I --> J --> K
+
+    K --> L
+    K --> M
+    K --> N
+    K --> O
+    K --> P
+    K --> Q
+    K --> R
+
+    L --> S
+    M --> S
+    N --> S
+    O --> S
+    P --> S
+    Q --> S
+    R --> S
+
+    S --> T
+
+    style A fill:#243B55,color:#fff,stroke:#141E30
+    style T fill:#198754,color:#fff,stroke:#146C43
+    style B fill:#DCEBFA,color:#222
+    style C fill:#DCEBFA,color:#222
+    style S fill:#FFF0C2,color:#222
 ```
 ## 📚 SQL Tasks Performed
 
