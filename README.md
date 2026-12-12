@@ -72,17 +72,19 @@ flowchart TD
 ## 📸 Database Table Screenshots
 
 ### 1. Students Table
-![Students Table](screenshots/students.png)
+<img width="1672" height="400" alt="student table" src="https://github.com/user-attachments/assets/a17041e5-6021-4528-8802-9788f3d2005f" />
+
 
 ### 2. Courses Table
-![Courses Table](screenshots/courses.png)
+<img width="1667" height="232" alt="courses table" src="https://github.com/user-attachments/assets/a10376ee-0068-4af3-ae1c-33fe1c417872" />
 
 ### 3. Instructors Table
-![Instructors Table](screenshots/instructors.png)
+<img width="1367" height="230" alt="instroctor table" src="https://github.com/user-attachments/assets/ec071ae7-07e0-419e-b3e0-2e4e0ecec8c5" />
 
 ### 4. Enrollments Table
-![Enrollments Table](screenshots/enrollments.png)
+<img width="1662" height="215" alt="enrollment table" src="https://github.com/user-attachments/assets/1606c7c9-c383-458e-ab37-c180b7eab0c0" />
 
 ### 5. Departments Table
-![Departments Table](screenshots/departments.png)
+<img width="1665" height="175" alt="department tables" src="https://github.com/user-attachments/assets/cdd0c8bc-0505-4a5c-a005-202670cda661" />
+
 
