@@ -91,21 +91,24 @@ flowchart TD
 ## 💻 SQL Query Output Screenshots
 
 ### 1. INSERT Operation
+*Inserted a new student record (StudentID: 13, Meera Patel) into the Students table.
 
 <img width="1207" height="341" alt="insert new student meera" src="https://github.com/user-attachments/assets/47ef8e96-8738-4d76-807a-3e7d4eb892cc" />
 
 ### 2. SELECT Operation
+*Retrieved all student records from the Students table.
 
 <img width="1142" height="362" alt="select oparation" src="https://github.com/user-attachments/assets/24a04aaa-3800-4131-8fe5-0860e56dff22" />
 
 
 ### 3. UPDATE Operation
+*Updated Meera Patel's email address to `meera.patel@gmail.com`
 
 <img width="1686" height="175" alt="upadate operation" src="https://github.com/user-attachments/assets/37ab8a9f-016e-4526-95d0-811bff8626cd" />
 
 
 ### 4. DELETE Operation
-
+*Deleted the test student record with StudentID 13 from the Students table.
 <img width="1311" height="412" alt="delete operation" src="https://github.com/user-attachments/assets/4298baa3-9ca0-4668-8b1e-6890dae92db5" />
 
 
@@ -125,4 +128,25 @@ flowchart TD
 
 <img width="1671" height="352" alt="case statement" src="https://github.com/user-attachments/assets/dfdd65e3-cfba-4132-9a78-e255a7fe4fd0" />
 
+## 🎥 Project Explanation Video
+
+[▶️ Watch Project Explanation Video](PASTE_YOUR_VIDEO_LINK_HERE)
+
+---
+
+<div align="center">
+
+## 👩‍💻 Author
+
+### **Khushi Chaudhary**
+
+Computer Engineering Student
+
+**SQL | MySQL | Database Management**
+
+---
+
+### ✨ Thank You for Visiting! ✨
+
+</div>
 
