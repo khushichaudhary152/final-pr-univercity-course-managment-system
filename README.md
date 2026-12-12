@@ -13,25 +13,45 @@ A MySQL-based relational database project designed to manage university records,
 
 It demonstrates practical SQL operations, database relationships, and advanced query techniques.
 
+
 ## 🎯 Project Objectives
 
-* Design and manage a relational database.
-* Perform CRUD operations using SQL.
-* Retrieve and manipulate data efficiently.
-* Implement Joins, Subqueries, and Aggregate Functions.
-* Apply advanced SQL concepts and queries.
+The main objectives of this project are:
+
+- To design and develop a structured University Course Management Database.
+- To create and manage relational tables using MySQL.
+- To establish relationships using Primary Keys and Foreign Keys.
+- To perform CRUD operations on student, instructor, course, and department records.
+- To retrieve and filter data using SQL queries.
+- To apply aggregate functions, GROUP BY, HAVING, and DISTINCT.
+- To understand and implement INNER JOIN, LEFT JOIN, and RIGHT JOIN.
+- To use subqueries, date functions, string functions, and window functions.
+- To generate meaningful results and improve database management skills.
+
 
  ## 🗄️ Database Structure
 
-**Database Name:** `UniversityCourseManagement`
+The project consists of five relational tables:
 
-| Sr. No. | Table Name | Description |
-|:---:|---|---|
-| 01 | Students | Stores student details |
-| 02 | Courses | Stores course information |
-| 03 | Instructors | Stores instructor details |
-| 04 | Enrollments | Manages student course enrollments |
-| 05 | Departments | Stores department information |
+| No. | Table Name | Primary Key | Foreign Key | Purpose |
+|---|---|---|---|---|
+| 1 | Departments | DepartmentID | — | Stores department details |
+| 2 | Instructors | InstructorID | DepartmentID | Stores instructor information |
+| 3 | Students | StudentID | — | Stores student details |
+| 4 | Courses | CourseID | InstructorID, DepartmentID | Stores course information |
+| 5 | Enrollments | EnrollmentID | StudentID, CourseID | Manages student course registrations |
+
+### Database Summary
+
+| Database Detail | Count |
+|---|---:|
+| Database Name | UniversityDB |
+| Total Tables | 5 |
+| Departments Records | 2 |
+| Instructors Records | 4 |
+| Students Records | 12 |
+| Courses Records | 6 |
+| Enrollments Records | 45 |
 
 ## 🔄 Project Workflow
 
@@ -103,25 +123,29 @@ flowchart TD
 ```
 ## 📚 SQL Tasks Performed
 
-| No. | SQL Concept | Description |
-|:---:|---|---|
-| 01 | CRUD Operations | Insert, Select, Update, Delete |
-| 02 | WHERE Clause | Filter students by enrollment date |
-| 03 | JOIN + LIMIT | Retrieve Mathematics courses |
-| 04 | GROUP BY + HAVING | Count students in each course |
-| 05 | GROUP BY + HAVING | Find students enrolled in both courses |
-| 06 | IN Operator | Find students enrolled in either course |
-| 07 | AVG() | Calculate average course credits |
-| 08 | MAX() | Find maximum instructor salary |
-| 09 | COUNT() | Count students by department |
-| 10 | INNER JOIN | Retrieve students with courses |
-| 11 | LEFT JOIN | Retrieve all students with courses |
-| 12 | Subquery | Find students in courses with over 10 students |
-| 13 | YEAR() | Extract enrollment year |
-| 14 | CONCAT() | Combine instructor names |
-| 15 | Window Function | Calculate running enrollment total |
-| 16 | CASE Statement | Classify students as Senior or Junior |
 
+| No. | SQL Task | Description |
+|---|---|---|
+| 1 | Database Creation | Created UniversityDB database |
+| 2 | Table Creation | Created 5 relational tables |
+| 3 | Constraints | Applied Primary Keys and Foreign Keys |
+| 4 | Data Insertion | Inserted records into all tables |
+| 5 | CRUD Operations | Performed INSERT, SELECT, UPDATE and DELETE |
+| 6 | WHERE Clause | Filtered student records by enrollment date |
+| 7 | LIMIT | Retrieved Mathematics courses with a limit of 5 |
+| 8 | GROUP BY | Grouped students according to courses |
+| 9 | HAVING | Filtered courses having more than 5 students |
+| 10 | DISTINCT | Retrieved unique student records |
+| 11 | Aggregate Functions | Used COUNT, SUM, AVG, MAX and MIN |
+| 12 | INNER JOIN | Retrieved matching student and course records |
+| 13 | LEFT JOIN | Retrieved all students with course details |
+| 14 | RIGHT JOIN | Retrieved all students using RIGHT JOIN |
+| 15 | Subqueries | Retrieved students based on enrollment conditions |
+| 16 | Date Functions | Used YEAR() and DATE_SUB() |
+| 17 | String Functions | Combined instructor names using CONCAT() |
+| 18 | Window Functions | Calculated running totals using SUM() OVER() |
+| 19 | CASE Statement | Classified students as Senior or Junior |
+| 20 | Data Analysis | Performed queries to generate meaningful results |
 ## 📸 Database Table Screenshots
 
 ### 1. Students Table
